@@ -1,0 +1,17 @@
+idf_component_register(
+    SRCS
+        "src/awe_core.cpp"
+        "src/awe_memory.cpp"
+        "src/awe_model.cpp"
+        "src/awe_detector.cpp"
+        "src/awe_frontend.cpp"
+    INCLUDE_DIRS
+        "include"
+    PRIV_INCLUDE_DIRS
+        "models/include"
+    REQUIRES
+        esp_timer
+        esp_psram
+        espressif__esp-tflite-micro
+        esphome__esp-micro-speech-features
+)

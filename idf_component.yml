@@ -1,0 +1,7 @@
+version: "0.2.0"
+description: "Augmatic Wake Engine (AWE) - Deterministic streaming wake-word engine for ESP32-S3"
+url: "https://github.com/augmatic/augmatic_wake_engine"
+dependencies:
+  idf: ">=5.0"
+  espressif/esp-tflite-micro: "^1.4.2"
+  esphome/esp-micro-speech-features: "^1.2.3"
